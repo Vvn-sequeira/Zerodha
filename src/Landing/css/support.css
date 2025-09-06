@@ -1,0 +1,29 @@
+
+#supportHero{
+     background-color: blue;
+     color: white;
+     background-color: rgb(56, 126, 209);
+}
+#supportHero a{
+      color: white;
+      text-decoration: none;
+      margin-right: 12px ;
+      transition: 0.9s;
+}
+#supportHero a:hover{
+     text-decoration:underline;
+}
+#supportTitle{
+     display: flex;
+     justify-content: space-between;
+     margin: 0 100px ;
+}
+input{
+     padding: 30px ;
+     width: 100%;
+     font-size: 17px ;
+     margin-bottom: 9px ;
+}
+#featured{
+       padding-left: 93px ;
+}
