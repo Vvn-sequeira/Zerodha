@@ -1,5 +1,6 @@
 import React from 'react';
 import "../css/HomeHero.css"
+import { Link } from 'react-router-dom';
 function Hero() {
     return ( 
     <div className='container p-1  '>

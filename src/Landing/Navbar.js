@@ -25,7 +25,7 @@ function Navbar() {
             <form class="d-flex" role="search">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
               <li class="nav-item " >
-                <Link class="nav-link active" style={{color : "red"}} aria-current="page" to={"/"}>
+                <Link class="nav-link active" style={{color : "red"}} aria-current="page" to={"https://kite-omega-ten.vercel.app/"}>
                   Start trading now !
                 </Link>
               </li>
